@@ -1,2 +1,2 @@
-Welcome to the javascripts wiki!
+## Welcome to the javascripts wiki!
 ettetetetetteet
